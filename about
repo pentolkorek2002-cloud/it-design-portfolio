@@ -1,0 +1,16 @@
+# IT Design Portfolio
+
+This repository showcases sample projects in Information Technology Design — including web interfaces, UI layouts, and prototype structures.
+
+## Contents
+- **index.html** – a simple homepage layout example  
+- **style.css** – base visual style (colors, layout, typography)  
+- **script.js** – minimal interaction example  
+- **assets/** – contains wireframes or mockups
+
+## About
+Created as a demo portfolio by an Information Technology Designer.  
+Focus areas: UX flow, UI structure, and responsive web layout.
+
+---
+© 2025 – Designed for learning and showcasing design logic.
